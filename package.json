@@ -5,6 +5,7 @@
   "type": "module",
   "license": "MIT",
   "devDependencies": {
+    "tsdown": "0.22.2",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   }
