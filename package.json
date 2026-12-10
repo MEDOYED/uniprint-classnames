@@ -1,1 +1,7 @@
-{}
+{
+  "name": "@uniprint/classnames",
+  "version": "1.0.0",
+  "description": "Lightweight utility for joining CSS and SCSS class names",
+  "type": "module",
+  "license": "MIT"
+}
