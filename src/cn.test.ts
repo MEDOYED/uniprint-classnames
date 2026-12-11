@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { cn } from "./cn";
+
+import { cn } from "./cn.js";
 
 describe("cn", () => {
   describe("strings only", () => {
@@ -61,11 +62,7 @@ describe("cn", () => {
     it("should handle different conditions", () => {
       const isActive = true;
       const isPrimary = true;
-      const result = cn(
-        isActive && "active",
-        "button",
-        isPrimary ? "primary" : "secondary",
-      );
+      const result = cn(isActive && "active", "button", isPrimary ? "primary" : "secondary");
       expect(result).toBe("active button primary");
     });
 
@@ -131,7 +128,7 @@ describe("cn", () => {
       const result = cn(
         "button",
         { active: true, falseClass: false },
-        { primary: 4, secondFalseClass: 0 },
+        { primary: 4, secondFalseClass: 0 }
       );
       expect(result).toBe("button active primary");
     });
@@ -150,7 +147,7 @@ describe("cn", () => {
         isOdd && "isOdd",
         true,
         false,
-        undefined,
+        undefined
       );
       expect(result).toBe("button active primary isOdd");
     });
