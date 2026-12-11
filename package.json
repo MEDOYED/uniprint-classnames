@@ -4,6 +4,10 @@
   "description": "Lightweight utility for joining CSS and SCSS class names",
   "type": "module",
   "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc"
+  },
   "devDependencies": {
     "tsdown": "0.22.2",
     "typescript": "6.0.3",
