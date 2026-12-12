@@ -4,10 +4,30 @@
   "description": "Lightweight utility for joining CSS and SCSS class names",
   "type": "module",
   "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "classnames",
+    "cn",
+    "css",
+    "scss",
+    "typescript",
+    "uniprint"
+  ],
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc",
-    "build": "rm -rf dist && tsc -p tsconfig.build.json"
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
   },
   "devDependencies": {
     "typescript": "6.0.3",
